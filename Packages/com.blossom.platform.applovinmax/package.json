@@ -1,0 +1,18 @@
+{
+  "name": "com.blossom.platform.applovinmax",
+  "displayName": "Blossom-AppLovinMax",
+  "author": {
+    "name": "Lovescream",
+    "url": ""
+  },
+  "version": "0.0.4",
+  "unity": "6000.2",
+  "description": "Blossom AppLovinMax",
+  "keywords": [
+  ],
+  "dependencies": {
+    "com.blossom.common": "0.0.0",
+    "com.applovin.mediation.ads": "0.0.0"
+  },
+  "category": "Blossom"
+}

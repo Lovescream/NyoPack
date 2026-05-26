@@ -1,0 +1,674 @@
+{
+  "owner": "Lovescream",
+  "repo": "NyoPack",
+  "defaultRef": "V1.0.0",
+  "groups": [
+    {
+      "name": "Required",
+      "displayName": "Required",
+      "installAll": false
+    },
+    {
+      "name": "Core",
+      "displayName": "Core",
+      "installAll": true
+    },
+    {
+      "name": "Persistence",
+      "displayName": "Persistence",
+      "installAll": false
+    },
+    {
+      "name": "Networking",
+      "displayName": "Networking",
+      "installAll": false
+    },
+    {
+      "name": "Analytics",
+      "displayName": "Analytics",
+      "installAll": false
+    },
+    {
+      "name": "Platform",
+      "displayName": "Platform",
+      "installAll": false
+    },
+    {
+      "name": "Monetization",
+      "displayName": "Monetization",
+      "installAll": true
+    },
+    {
+      "name": "Presentation",
+      "displayName": "Presentation",
+      "installAll": false
+    }
+  ],
+  "packages": [
+    {
+      "name": "com.blossom.common",
+      "displayName": "Blossom.Common",
+      "version": "0.0.4",
+      "group": "Required",
+      "isRequired": true,
+      "path": "Packages/com.blossom.common",
+      "refName": "",
+      "requiredDependencies": [],
+      "optionalDependencies": []
+    },
+    {
+      "name": "com.blossom.core.entities",
+      "displayName": "Core.Entities",
+      "version": "0.0.3",
+      "group": "Core",
+      "isRequired": false,
+      "path": "Packages/com.blossom.core.entities",
+      "refName": "",
+      "requiredDependencies": [],
+      "optionalDependencies": []
+    },
+    {
+      "name": "com.blossom.core.pooling",
+      "displayName": "Core.Pooling",
+      "version": "0.0.4",
+      "group": "Core",
+      "isRequired": false,
+      "path": "Packages/com.blossom.core.pooling",
+      "refName": "",
+      "requiredDependencies": [],
+      "optionalDependencies": []
+    },
+    {
+      "name": "com.blossom.core.resource",
+      "displayName": "Core.Resource",
+      "version": "0.0.4",
+      "group": "Core",
+      "isRequired": false,
+      "path": "Packages/com.blossom.core.resource",
+      "refName": "",
+      "requiredDependencies": [],
+      "optionalDependencies": []
+    },
+    {
+      "name": "com.blossom.core.scenes",
+      "displayName": "Core.Scenes",
+      "version": "0.0.7",
+      "group": "Core",
+      "isRequired": false,
+      "path": "Packages/com.blossom.core.scenes",
+      "refName": "",
+      "requiredDependencies": [],
+      "optionalDependencies": []
+    },
+    {
+      "name": "com.blossom.core.ui",
+      "displayName": "Core.UI",
+      "version": "0.1.3",
+      "group": "Core",
+      "isRequired": false,
+      "path": "Packages/com.blossom.core.ui",
+      "refName": "",
+      "requiredDependencies": [
+        {
+          "name": "dotween",
+          "displayName": "DOTween",
+          "installMode": "Manual",
+          "installId": "",
+          "autoInstall": false,
+          "note": "DOTween must be installed manually and setup via Tools > DOTween Utility Panel > Setup DOTween...",
+          "detectMode": "TypeExists",
+          "detectValue": "DG.Tweening.DOTween|DG.Tweening.ShortcutExtensions"
+        }
+      ],
+      "optionalDependencies": []
+    },
+    {
+      "name": "com.blossom.networking.online",
+      "displayName": "Networking.Online",
+      "version": "0.0.3",
+      "group": "Networking",
+      "isRequired": false,
+      "path": "Packages/com.blossom.networking.online",
+      "refName": "",
+      "requiredDependencies": [],
+      "optionalDependencies": []
+    },
+    {
+      "name": "com.blossom.persistence.akiv",
+      "displayName": "Persistence.Akiv",
+      "version": "0.0.3",
+      "group": "Persistence",
+      "isRequired": false,
+      "path": "Packages/com.blossom.persistence.akiv",
+      "refName": "",
+      "requiredDependencies": [
+        {
+          "name": "com.unity.nuget.newtonsoft-json",
+          "displayName": "Newtonsoft Json",
+          "installMode": "UnityPackage",
+          "installId": "com.unity.nuget.newtonsoft-json",
+          "autoInstall": true,
+          "note": ""
+        }
+      ],
+      "optionalDependencies": []
+    },
+    {
+      "name": "com.blossom.analytics",
+      "displayName": "Blossom.Analytics",
+      "version": "0.0.5",
+      "group": "Analytics",
+      "isRequired": false,
+      "path": "Packages/com.blossom.analytics",
+      "refName": "",
+      "requiredDependencies": [],
+      "optionalDependencies": []
+    },
+    {
+      "name": "com.blossom.platform.applovinmax",
+      "displayName": "Platform.AppLovinMax",
+      "version": "0.0.4",
+      "group": "Platform",
+      "isRequired": false,
+      "path": "Packages/com.blossom.platform.applovinmax",
+      "refName": "",
+      "requiredDependencies": [
+        {
+          "name": "com.blossom.common",
+          "displayName": "Blossom.Common",
+          "installMode": "CatalogPackage",
+          "installId": "",
+          "autoInstall": true,
+          "note": ""
+        }
+      ],
+      "optionalDependencies": [
+        {
+          "name": "com.applovin.mediation.ads",
+          "displayName": "AppLovin MAX",
+          "installMode": "ScopedRegistry",
+          "installId": "com.applovin.mediation.ads",
+          "autoInstall": true,
+          "note": "AppLovin MAX scoped registries will be added automatically.",
+          "detectMode": "PackageAndDefineSymbol",
+          "detectValue": "SDK_APPLOVINMAX",
+          "installDefineSymbols": [
+            "SDK_APPLOVINMAX"
+          ],
+          "removeDefineSymbols": [
+            "SDK_APPLOVINMAX"
+          ],
+          "registries": [
+            {
+              "name": "AppLovin MAX Unity",
+              "url": "https://unity.packages.applovin.com/",
+              "scopes": [
+                "com.applovin.mediation.ads",
+                "com.applovin.mediation.adapters",
+                "com.applovin.mediation.dsp"
+              ]
+            },
+            {
+              "name": "package.openupm.com",
+              "url": "https://package.openupm.com",
+              "scopes": [
+                "com.google.external-dependency-manager"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "com.blossom.platform.gameanalytics",
+      "displayName": "Blossom-GameAnalytics",
+      "version": "0.0.5",
+      "group": "Platform",
+      "isRequired": false,
+      "path": "Packages/com.blossom.platform.gameanalytics",
+      "refName": "",
+      "requiredDependencies": [
+        {
+          "name": "com.blossom.analytics",
+          "displayName": "Blossom-Analytics",
+          "installMode": "CatalogPackage",
+          "installId": "",
+          "autoInstall": true,
+          "note": ""
+        },
+        {
+          "name": "com.google.external-dependency-manager",
+          "displayName": "External Dependency Manager for Unity",
+          "installMode": "ScopedRegistry",
+          "installId": "com.google.external-dependency-manager",
+          "autoInstall": true,
+          "note": "GameAnalytics 설치 전에 EDM4U를 먼저 설치합니다.",
+          "registries": [
+            {
+              "name": "package.openupm.com",
+              "url": "https://package.openupm.com",
+              "scopes": [
+                "com.google.external-dependency-manager"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "com.cysharp.unitask",
+          "displayName": "UniTask",
+          "installMode": "GitPackage",
+          "installId": "https://github.com/Cysharp/UniTask.git?path=src/UniTask/Assets/Plugins/UniTask",
+          "autoInstall": true,
+          "note": ""
+        }
+      ],
+      "optionalDependencies": [
+        {
+          "name": "com.gameanalytics.sdk",
+          "displayName": "GameAnalytics",
+          "installMode": "ScopedRegistry",
+          "installId": "com.gameanalytics.sdk",
+          "autoInstall": true,
+          "note": "EDM4U 설치 후 GameAnalytics를 설치합니다.",
+          "detectMode": "PackageAndDefineSymbol",
+          "detectValue": "SDK_GAMEANALYTICS",
+          "installDefineSymbols": [
+            "SDK_GAMEANALYTICS"
+          ],
+          "removeDefineSymbols": [
+            "SDK_GAMEANALYTICS"
+          ],
+          "registries": [
+            {
+              "name": "Game Package Registry by Google",
+              "url": "https://unityregistry-pa.googleapis.com/",
+              "scopes": [
+                "com.google"
+              ]
+            },
+            {
+              "name": "package.openupm.com",
+              "url": "https://package.openupm.com",
+              "scopes": [
+                "com.gameanalytics"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "com.blossom.platform.singular",
+      "displayName": "Blossom-Singular",
+      "version": "0.0.7",
+      "group": "Platform",
+      "isRequired": false,
+      "path": "Packages/com.blossom.platform.singular",
+      "refName": "",
+      "requiredDependencies": [
+        {
+          "name": "com.blossom.analytics",
+          "displayName": "Blossom-Analytics",
+          "installMode": "CatalogPackage",
+          "installId": "",
+          "autoInstall": true,
+          "note": ""
+        },
+        {
+          "name": "singular-unity-package",
+          "displayName": "Singular",
+          "installMode": "GitPackage",
+          "installId": "https://github.com/singular-labs/Singular-Unity-SDK.git",
+          "autoInstall": true,
+          "note": "",
+          "detectMode": "PackageAndDefineSymbol",
+          "detectValue": "SDK_SINGULAR",
+          "installDefineSymbols": [
+            "SDK_SINGULAR"
+          ],
+          "removeDefineSymbols": [
+            "SDK_SINGULAR"
+          ]
+        },
+        {
+          "name": "com.cysharp.unitask",
+          "displayName": "UniTask",
+          "installMode": "GitPackage",
+          "installId": "https://github.com/Cysharp/UniTask.git?path=src/UniTask/Assets/Plugins/UniTask",
+          "autoInstall": true,
+          "note": ""
+        }
+      ],
+      "optionalDependencies": []
+    },
+    {
+      "name": "com.blossom.platform.firebase",
+      "displayName": "Blossom-Firebase",
+      "version": "0.0.5",
+      "group": "Platform",
+      "isRequired": false,
+      "path": "Packages/com.blossom.platform.firebase",
+      "refName": "",
+      "requiredDependencies": [
+        {
+          "name": "com.blossom.analytics",
+          "displayName": "Blossom-Analytics",
+          "installMode": "CatalogPackage",
+          "installId": "",
+          "autoInstall": true,
+          "note": ""
+        },
+        {
+          "name": "com.google.external-dependency-manager",
+          "displayName": "External Dependency Manager for Unity",
+          "installMode": "ScopedRegistry",
+          "installId": "com.google.external-dependency-manager",
+          "autoInstall": true,
+          "note": "Firebase 설치 전에 EDM4U를 먼저 설치합니다.",
+          "detectMode": "PackageList",
+          "detectValue": "",
+          "installDefineSymbols": [
+            "SDK_FIREBASE"
+          ],
+          "removeDefineSymbols": [
+            "SDK_FIREBASE",
+            "SDK_FIREBASE_ANALYTICS",
+            "SDK_FIREBASE_AUTH",
+            "SDK_FIREBASE_CRASHLYTICS"
+          ],
+          "registries": [
+            {
+              "name": "package.openupm.com",
+              "url": "https://package.openupm.com",
+              "scopes": [
+                "com.google.external-dependency-manager"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "com.google.firebase.app",
+          "displayName": "Firebase App",
+          "installMode": "GitPackage",
+          "installId": "https://github.com/GameWorkstore/com.google.firebase.app.git",
+          "autoInstall": true,
+          "note": "",
+          "detectMode": "PackageList",
+          "detectValue": "",
+          "installDefineSymbols": [],
+          "removeDefineSymbols": [],
+          "registries": []
+        },
+        {
+          "name": "com.cysharp.unitask",
+          "displayName": "UniTask",
+          "installMode": "GitPackage",
+          "installId": "https://github.com/Cysharp/UniTask.git?path=src/UniTask/Assets/Plugins/UniTask",
+          "autoInstall": true,
+          "note": "",
+          "detectMode": "PackageList",
+          "detectValue": "",
+          "installDefineSymbols": [],
+          "removeDefineSymbols": [],
+          "registries": []
+        }
+      ],
+      "optionalDependencies": [
+        {
+          "name": "com.google.firebase.analytics",
+          "displayName": "Analytics",
+          "installMode": "GitPackage",
+          "installId": "https://github.com/GameWorkstore/com.google.firebase.analytics.git",
+          "autoInstall": true,
+          "note": "",
+          "detectMode": "PackageAndDefineSymbol",
+          "detectValue": "SDK_FIREBASE_ANALYTICS",
+          "installDefineSymbols": [
+            "SDK_FIREBASE_ANALYTICS"
+          ],
+          "removeDefineSymbols": [
+            "SDK_FIREBASE_ANALYTICS"
+          ],
+          "registries": []
+        },
+        {
+          "name": "com.google.firebase.auth",
+          "displayName": "Auth",
+          "installMode": "GitPackage",
+          "installId": "https://github.com/GameWorkstore/com.google.firebase.auth.git",
+          "autoInstall": true,
+          "note": "",
+          "detectMode": "PackageAndDefineSymbol",
+          "detectValue": "SDK_FIREBASE_AUTH",
+          "installDefineSymbols": [
+            "SDK_FIREBASE_AUTH"
+          ],
+          "removeDefineSymbols": [
+            "SDK_FIREBASE_AUTH"
+          ],
+          "registries": []
+        },
+        {
+          "name": "com.google.firebase.crashlytics",
+          "displayName": "Crashlytics",
+          "installMode": "GitPackage",
+          "installId": "https://github.com/GameWorkstore/com.google.firebase.crashlytics.git",
+          "autoInstall": true,
+          "note": "",
+          "detectMode": "PackageAndDefineSymbol",
+          "detectValue": "SDK_FIREBASE_CRASHLYTICS",
+          "installDefineSymbols": [
+            "SDK_FIREBASE_CRASHLYTICS"
+          ],
+          "removeDefineSymbols": [
+            "SDK_FIREBASE_CRASHLYTICS"
+          ],
+          "registries": []
+        }
+      ]
+    },
+    {
+      "name": "com.blossom.monetization.ads",
+      "displayName": "Monetization.Ads",
+      "version": "0.0.7",
+      "group": "Monetization",
+      "isRequired": false,
+      "path": "Packages/com.blossom.monetization.ads",
+      "refName": "",
+      "requiredDependencies": [
+        {
+          "name": "com.blossom.common",
+          "displayName": "Blossom.Common",
+          "installMode": "CatalogPackage",
+          "installId": "",
+          "autoInstall": true,
+          "note": ""
+        },
+        {
+          "name": "com.blossom.networking.online",
+          "displayName": "Networking.Online",
+          "installMode": "CatalogPackage",
+          "installId": "",
+          "autoInstall": true,
+          "note": ""
+        },
+        {
+          "name": "com.blossom.analytics",
+          "displayName": "Blossom-Analytics",
+          "installMode": "CatalogPackage",
+          "installId": "",
+          "autoInstall": true,
+          "note": ""
+        },
+        {
+          "name": "com.blossom.platform.applovinmax",
+          "displayName": "Platform.AppLovinMax",
+          "installMode": "CatalogPackage",
+          "installId": "",
+          "autoInstall": true,
+          "note": ""
+        },
+        {
+          "name": "com.cysharp.unitask",
+          "displayName": "UniTask",
+          "installMode": "GitPackage",
+          "installId": "https://github.com/Cysharp/UniTask.git?path=src/UniTask/Assets/Plugins/UniTask",
+          "autoInstall": true,
+          "note": ""
+        }
+      ],
+      "optionalDependencies": [
+        {
+          "name": "com.applovin.mediation.ads",
+          "displayName": "AppLovin MAX",
+          "installMode": "ScopedRegistry",
+          "installId": "com.applovin.mediation.ads",
+          "autoInstall": true,
+          "note": "AppLovin MAX scoped registries will be added automatically.",
+          "detectMode": "PackageAndDefineSymbol",
+          "detectValue": "SDK_APPLOVINMAX",
+          "installDefineSymbols": [
+            "SDK_APPLOVINMAX"
+          ],
+          "removeDefineSymbols": [
+            "SDK_APPLOVINMAX"
+          ],
+          "registries": [
+            {
+              "name": "AppLovin MAX Unity",
+              "url": "https://unity.packages.applovin.com/",
+              "scopes": [
+                "com.applovin.mediation.ads",
+                "com.applovin.mediation.adapters",
+                "com.applovin.mediation.dsp"
+              ]
+            },
+            {
+              "name": "package.openupm.com",
+              "url": "https://package.openupm.com",
+              "scopes": [
+                "com.google.external-dependency-manager"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "com.blossom.monetization.iap",
+      "displayName": "Monetization.IAP",
+      "version": "0.0.8",
+      "group": "Monetization",
+      "isRequired": false,
+      "path": "Packages/com.blossom.monetization.iap",
+      "refName": "",
+      "requiredDependencies": [
+        {
+          "name": "com.blossom.common",
+          "displayName": "Blossom.Common",
+          "installMode": "CatalogPackage",
+          "installId": "",
+          "autoInstall": true,
+          "note": ""
+        },
+        {
+          "name": "com.blossom.networking.online",
+          "displayName": "Networking.Online",
+          "installMode": "CatalogPackage",
+          "installId": "",
+          "autoInstall": true,
+          "note": ""
+        },
+        {
+          "name": "com.blossom.analytics",
+          "displayName": "Blossom-Analytics",
+          "installMode": "CatalogPackage",
+          "installId": "",
+          "autoInstall": true,
+          "note": ""
+        },
+        {
+          "name": "com.cysharp.unitask",
+          "displayName": "UniTask",
+          "installMode": "GitPackage",
+          "installId": "https://github.com/Cysharp/UniTask.git?path=src/UniTask/Assets/Plugins/UniTask",
+          "autoInstall": true,
+          "note": ""
+        }
+      ],
+      "optionalDependencies": []
+    },
+    {
+      "name": "com.blossom.presentation.haptic",
+      "displayName": "Presentation.Haptic",
+      "version": "0.0.3",
+      "group": "Presentation",
+      "isRequired": false,
+      "path": "Packages/com.blossom.presentation.haptic",
+      "refName": "",
+      "requiredDependencies": [],
+      "optionalDependencies": []
+    },
+    {
+      "name": "com.blossom.presentation.receive",
+      "displayName": "Presentation.Receive",
+      "version": "0.0.4",
+      "group": "Presentation",
+      "isRequired": false,
+      "path": "Packages/com.blossom.presentation.receive",
+      "refName": "",
+      "requiredDependencies": [
+        {
+          "name": "dotween",
+          "displayName": "DOTween",
+          "installMode": "Manual",
+          "installId": "",
+          "autoInstall": false,
+          "note": "DOTween must be installed manually and setup via Tools > DOTween Utility Panel > Setup DOTween...",
+          "detectMode": "TypeExists",
+          "detectValue": "DG.Tweening.DOTween|DG.Tweening.ShortcutExtensions"
+        }
+      ],
+      "optionalDependencies": []
+    },
+    {
+      "name": "com.blossom.presentation.review",
+      "displayName": "Blossom-Review",
+      "version": "0.0.3",
+      "group": "Presentation",
+      "isRequired": false,
+      "path": "Packages/com.blossom.presentation.review",
+      "refName": "",
+      "requiredDependencies": [
+        {
+          "name": "com.blossom.core.ui",
+          "displayName": "Blossom-UI",
+          "installMode": "CatalogPackage",
+          "installId": "",
+          "autoInstall": true,
+          "note": ""
+        },
+        {
+          "name": "com.google.play.review",
+          "displayName": "Google Play In-app Review",
+          "installMode": "ScopedRegistry",
+          "installId": "com.google.play.review",
+          "autoInstall": true,
+          "note": "Google Play In-app Review를 먼저 설치합니다. Google Play Common, Google Play Core가 함께 설치됩니다.",
+          "registries": [
+            {
+              "name": "package.openupm.com",
+              "url": "https://package.openupm.com",
+              "scopes": [
+                "com.google.play.common",
+                "com.google.play.core",
+                "com.google.play.review"
+              ]
+            }
+          ]
+        }
+      ],
+      "optionalDependencies": []
+    }
+  ]
+}

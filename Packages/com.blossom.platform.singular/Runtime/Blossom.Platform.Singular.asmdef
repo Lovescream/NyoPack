@@ -1,0 +1,10 @@
+{
+  "name": "Blossom.Platform.Singular",
+  "references": [
+    "Blossom.Common",
+    "Blossom.Analytics",
+    "UnityEngine.Purchasing",
+    "SingularSDK",
+    "UniTask"
+  ]
+}

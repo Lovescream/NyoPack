@@ -1,0 +1,7 @@
+{
+  "name": "Blossom.Platform.AppLovinMax",
+  "references": [
+    "Blossom.Common",
+    "MaxSdk.Scripts"
+  ]
+}

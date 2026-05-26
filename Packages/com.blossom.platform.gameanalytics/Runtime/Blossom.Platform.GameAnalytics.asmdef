@@ -1,0 +1,9 @@
+{
+  "name": "Blossom.Platform.GameAnalytics",
+  "references": [
+    "Blossom.Analytics",
+    "UnityEngine.Purchasing",
+    "GameAnalyticsSDK",
+    "UniTask"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "com.blossom.persistence.akiv",
+  "displayName": "Blossom-Akiv",
+  "author": {
+    "name": "Lovescream",
+    "url": ""
+  },
+  "version": "0.0.3",
+  "unity": "6000.2",
+  "description": "Blossom Akiv",
+  "keywords": [
+  ],
+  "dependencies": {
+    "com.unity.nuget.newtonsoft-json": "3.0.2"
+  },
+  "category": "Blossom"
+}
